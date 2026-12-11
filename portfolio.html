@@ -9,6 +9,63 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+  <style>
+  .portfolio-model-note {
+    margin: 24px 0 16px;
+    max-width: 760px;
+    color: #595959;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    text-align: left;
+    hyphens: none;
+  }
+
+  .portfolio-methodology {
+    margin-top: 16px;
+    border-top: 1px solid #deded9;
+    border-bottom: 1px solid #deded9;
+  }
+
+  .portfolio-methodology > summary {
+    padding: 18px 0;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+
+  .portfolio-methodology > summary:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+  }
+
+  .portfolio-methodology-content {
+    max-width: 760px;
+    padding: 0 0 24px;
+  }
+
+  .portfolio-methodology-content h3 {
+    margin: 24px 0 10px;
+    font-size: 1.1rem;
+  }
+
+  .portfolio-methodology-content p,
+  .portfolio-methodology-content li {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    text-align: left;
+    hyphens: none;
+  }
+
+  .portfolio-methodology-content ul {
+    padding-left: 22px;
+    margin: 10px 0 16px;
+  }
+
+  .portfolio-methodology-content li {
+    margin-bottom: 8px;
+  }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -47,10 +104,99 @@
         <div class="metric-item"><div class="n">€270K</div><div class="l">Assets Under Management</div></div>
         <div class="metric-item"><div class="n">11.8%</div><div class="l">Expected Return</div></div>
         <div class="metric-item"><div class="n">16%</div><div class="l">Volatility</div></div>
-        <div class="metric-item"><div class="n">0.61</div><div class="l">Sharpe Ratio</div></div>
+        <div class="metric-item"><div class="n">0.61</div><div class="l">Modelled Sharpe Ratio</div></div>
         <div class="metric-item"><div class="n">0.66</div><div class="l">Portfolio Correlation</div></div>
         <div class="metric-item"><div class="n">7</div><div class="l">Investment Themes</div></div>
       </div>
+      <p class="portfolio-model-note">
+  Return and risk metrics are assumption-based model estimates,
+  not realised performance.
+</p>
+
+<details class="portfolio-methodology">
+  <summary>Methodology and reference sources</summary>
+
+  <div class="portfolio-methodology-content">
+    <h3>Calculation status</h3>
+    <p>
+      The current return and risk estimates have not been independently
+      validated against complete historical return series or a verified
+      covariance matrix. The sources below form a reference framework;
+      they should not be interpreted as datasets already used to
+      calculate every displayed metric.
+    </p>
+
+    <h3>Expected-return references</h3>
+    <ul>
+      <li>
+        <strong>J.P. Morgan Asset Management:</strong>
+        Long-Term Capital Market Assumptions.
+      </li>
+      <li>
+        <strong>BlackRock:</strong>
+        Capital Market Assumptions.
+      </li>
+      <li>
+        <strong>Vanguard:</strong>
+        Vanguard Capital Markets Model forecasts.
+      </li>
+    </ul>
+    <p>
+      Sector-specific return assumptions involve additional judgement
+      and are not directly supported by these institutional forecasts
+      in every case.
+    </p>
+
+    <h3>Historical-data references</h3>
+    <ul>
+      <li>
+        <strong>Yahoo Finance:</strong>
+        historical adjusted prices and return data.
+      </li>
+      <li>
+        <strong>Morningstar:</strong>
+        ETF performance and risk statistics for comparison.
+      </li>
+    </ul>
+
+    <h3>Model assumptions and intended methodology</h3>
+    <ul>
+      <li><strong>Base currency:</strong> EUR.</li>
+      <li>
+        <strong>Historical analysis:</strong>
+        five years of monthly returns, where available.
+      </li>
+      <li>
+        <strong>Expected return:</strong>
+        forward-looking assumptions informed by institutional
+        forecasts and sector-specific judgement.
+      </li>
+      <li>
+        <strong>Volatility:</strong>
+        intended to be estimated from annualised historical
+        standard deviation.
+      </li>
+      <li>
+        <strong>Correlation and covariance:</strong>
+        intended to be calculated from historical monthly returns.
+      </li>
+      <li>
+        <strong>Portfolio correlation:</strong>
+        weighted average pairwise correlation among risky assets.
+      </li>
+      <li>
+        <strong>Risk-free rate:</strong>
+        an assumed annual rate of 2%.
+      </li>
+      <li>
+        <strong>Modelled Sharpe ratio:</strong>
+        expected annual return minus the assumed risk-free rate,
+        divided by estimated annualised volatility.
+        This is not a historical realised Sharpe ratio.
+      </li>
+    </ul>
+  </div>
+</details>
     </div>
   </section>
 
