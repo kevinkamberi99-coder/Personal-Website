@@ -65,6 +65,149 @@
   .portfolio-methodology-content li {
     margin-bottom: 8px;
   }
+    .allocation-intro {
+  margin-bottom: 28px;
+  color: #595959;
+  text-align: left;
+}
+
+.allocation-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: start;
+}
+
+.allocation-chart {
+  min-width: 0;
+  margin: 0;
+  padding: 24px;
+  border: 1px solid #deded9;
+  background: #fff;
+}
+
+.allocation-chart figcaption {
+  margin-bottom: 14px;
+  font-family: var(--serif, Georgia, serif);
+  font-size: 1.3rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.allocation-caption {
+  margin: 12px 0 20px;
+  color: #595959;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  text-align: left;
+  hyphens: none;
+}
+
+.allocation-bars {
+  display: grid;
+  gap: 17px;
+}
+
+.allocation-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px 12px;
+  align-items: baseline;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.allocation-row > span {
+  text-align: left;
+  hyphens: none;
+}
+
+.allocation-row strong,
+.allocation-legend strong {
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+}
+
+.allocation-track {
+  grid-column: 1 / -1;
+  height: 12px;
+  background: #f0f1ef;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.allocation-track > span {
+  display: block;
+  height: 100%;
+  background: #24566a;
+}
+
+.allocation-donut {
+  display: grid;
+  place-items: center;
+  width: min(100%, 250px);
+  aspect-ratio: 1;
+  margin: 28px auto;
+  border-radius: 50%;
+  background: conic-gradient(
+    #24566a 0% 60%,
+    #a67c3d 60% 95%,
+    #66816c 95% 100%
+  );
+}
+
+.allocation-donut > div {
+  display: grid;
+  place-content: center;
+  width: 65%;
+  height: 65%;
+  border-radius: 50%;
+  background: #fff;
+  text-align: center;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.allocation-legend {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.allocation-legend li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #deded9;
+  font-size: 0.95rem;
+}
+
+.allocation-legend li > span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.allocation-legend i {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 760px) {
+  .allocation-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .allocation-chart {
+    padding: 20px;
+  }
+}
 </style>
 </head>
 <body>
